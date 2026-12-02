@@ -7,7 +7,7 @@ This project presents an end-to-end Business Intelligence solution developed in 
 > 
 > *(Action Required: Export a high-resolution screenshot of your final `asisnpaintsD55.Report` view in Power BI Desktop and save it to `./assets/dashboard_overview.png`)*
 > 
-> `![Asian Paints Executive Dashboard Preview](./assets/dashboard_overview.png)`
+> video link - https://drive.google.com/file/d/1M4R1Hl8X4nkq_6R4mgIITRoNJoMhZUf4/view?usp=drive_link
 
 ---
 
@@ -31,23 +31,8 @@ In a large-scale decorative and industrial coatings enterprise like **Asian Pain
 
 ---
 
-## 📂 Project Structure
-This repository follows the official **Power BI Project (`.pbip`)** folder structure, separating the report definition from the semantic data model for optimal version control:
 
-```text
-├── 📁 asisnpaintsD55.Report/          # Report layout, pages, visuals, and theme metadata
-│   ├── 📁 definition/                # JSON definitions for report pages and visuals
-│   ├── 📁 StaticResources/           # Custom themes, color palettes, and brand logos
-│   └── 📄 report.json                # Core report configuration
-├── 📁 asisnpaintsD55.SemanticModel/   # Data model, relationships, Power Query, and DAX
-│   └── 📁 definition/                # TMDL/BIM model definitions
-├── 📁 assets/                        # Documentation screenshots for GitHub
-│   ├── dashboard_overview.png        # Full report view screenshot
-│   ├── data_model.png                # Star schema relationship view
-│   └── kpi_cards.png                 # Close-up of executive KPIs & slicers
-├── 📄 asisnpaintsD55.pbip            # Main Power BI Project pointer file (Open this in PBI)
-├── 📄 LICENSE                        # MIT License documentation
-└── 📄 README.md                      # Project documentation
+
 ```
 
 ---
@@ -147,9 +132,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Nancy Rana**
 > *"Data transformed into structure becomes insights; insights transformed into strategy becomes growth."*
 
-* **LinkedIn:** [Your LinkedIn Profile Link]
-* **GitHub:** [Your GitHub Profile Link]
-* **Portfolio:** [Your Portfolio Link]
 
 ---
 
